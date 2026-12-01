@@ -4,6 +4,6 @@ CFFI bindings for the KeyNub License Dongle, a USB license dongle: verify that a
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/AB-KeyNub/KeyNub-SDK.git           |
-| commit  | ff56f34                                                    |
+| commit  | f5fb3be                                                    |
 | systems | keynub-licdongle                                          |
 |---------+------------------------------------------------------------|
